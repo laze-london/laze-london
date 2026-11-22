@@ -141,6 +141,11 @@ if (filters.length) {
     products.forEach((p) => {
       p.hidden = !(f === 'all' || p.getAttribute('data-category') === f);
     });
+    // Nothing available in this category (empty, or only sold pieces): say so above the grid.
+    const empty = document.querySelector('.shop-empty');
+    if (empty) {
+      empty.hidden = [...products].some((p) => !p.hidden && (p.getAttribute('data-status') || 'available') === 'available');
+    }
   };
   filters.forEach((btn) => {
     btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-filter')));
