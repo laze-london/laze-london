@@ -39,3 +39,4 @@ Navbar tone rule: **dusty pink `#E0A7AF` on the green homepage**, **muted pink `
 - `product.html` — product detail template
 - `upholstery.html` / `restoration.html` / `sourcing.html` — individual service pages (from one template)
 - Shared components: navbar, footer, and the **contact form** (injected by `main.js` into `<div data-contact>`).
+- `workshops.html` / `booking.html` — workshops overview and booking form. Sizes, prices and session dates all live in `workshops.js` (edit there only).

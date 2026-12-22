@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshops | Laze</title>
+  <meta name="description" content="Small, hands-on upholstery workshops in SW15. Build a footstool from scratch in a small, medium or large size, with all tools and materials included." />
+  <meta name="theme-color" content="#E0E5E0" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=51" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVBAR (light) ============ -->
+  <header class="navbar navbar--light">
+    <div class="container nav-inner">
+      <a class="logo" href="/" aria-label="Laze home">laze</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="furniture"><svg class="nav-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58s1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>furniture</a>
+        <div class="nav-item has-dropdown">
+          <button class="nav-link" aria-haspopup="true" aria-expanded="false">
+            services
+            <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown" role="menu">
+            <a href="upholstery" role="menuitem">Upholstery</a>
+            <a href="sourcing" role="menuitem">Sourcing</a>
+            <a href="workshops" role="menuitem">Workshops</a>
+          </div>
+        </div>
+        <a class="nav-link" href="/#about">about</a>
+        <a class="nav-link" href="#contact">contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HEADER ============ -->
+    <section class="svc-section svc-header svc-header--compact ws-header">
+      <div class="svc-inner">
+        <div class="svc-hero ws-hero">
+          <div class="svc-hero__title"><h1 class="h1">Workshops</h1></div>
+          <div class="ws-hero__workshop">
+            <p class="ws-kicker">Workshop 01</p>
+            <h2 class="h2">Build a footstool from scratch</h2>
+          </div>
+          <p class="svc-text svc-hero__intro">Small, hands-on workshops in my home studio in SW15. Learn the craft of upholstery from someone who does it every day, and go home with a piece you made yourself. There are never more than 5 people in a class, so you get plenty of one-to-one help.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORKSHOP TYPES ============ -->
+    <section class="svc-section svc-section--tight-top ws-first">
+      <div class="svc-inner">
+        <div class="svc-intro">
+          <div class="svc-intro__heading ws-intro__spacer" aria-hidden="true"></div>
+          <div class="svc-intro__text ws-intro">
+            <p class="svc-text">Assemble your pre-cut, pre-drilled wooden base and finish with a fully upholstered footstool. I'll guide you through every stage: putting the base together, webbing, foam and wadding, cutting and fitting your fabric, then the neat corners and finishing that make it look professional.</p>
+            <p class="svc-text">The base comes pre-cut and drilled, so putting it together is quick and most of the session goes on the upholstery. No experience needed.</p>
+          </div>
+        </div>
+
+        <div class="svc-gallery">
+          <img style="flex-grow: 1.333" src="assets/laze-bench-front.jpg" alt="An upholstered bench made in the Laze studio" loading="lazy" decoding="async" />
+          <img style="flex-grow: 0.8" src="assets/laze-bench-detail.jpg" alt="Close up of the upholstery finish on a Laze bench" loading="lazy" decoding="async" />
+        </div>
+
+        <!-- Sizes: prices, hours and next dates are filled in from workshops.js -->
+        <div class="ws-sizes-head">
+          <h3 class="h3">Choose your size</h3>
+          <p class="ws-lead">Each size has its own sessions, so everyone in the class is making the same stool. The height depends on the legs you choose, which you pick on the day.</p>
+        </div>
+        <div class="ws-sizes">
+          <article class="ws-card" data-size-card="small">
+            <div class="ws-card__top">
+              <h4 class="ws-card__name">Small</h4>
+              <p class="ws-card__price" data-price></p>
+              <p class="ws-card__per">per person</p>
+            </div>
+            <p class="ws-card__desc">A compact stool for a bedroom, a reading corner or a child's room. A great first project.</p>
+            <dl class="ws-card__facts">
+              <dt>Finished size</dt><dd data-dims></dd>
+              <dt>Session</dt><dd data-hours></dd>
+              <dt>Max places</dt><dd data-group></dd>
+            </dl>
+            <p class="ws-card__next" data-next></p>
+            <a class="btn ws-card__btn" href="booking?size=small">Book small</a>
+          </article>
+          <article class="ws-card" data-size-card="medium">
+            <div class="ws-card__top">
+              <h4 class="ws-card__name">Medium</h4>
+              <p class="ws-card__price" data-price></p>
+              <p class="ws-card__per">per person</p>
+            </div>
+            <p class="ws-card__desc">The classic footstool, sized to sit in front of an armchair.</p>
+            <dl class="ws-card__facts">
+              <dt>Finished size</dt><dd data-dims></dd>
+              <dt>Session</dt><dd data-hours></dd>
+              <dt>Max places</dt><dd data-group></dd>
+            </dl>
+            <p class="ws-card__next" data-next></p>
+            <a class="btn ws-card__btn" href="booking?size=medium">Book medium</a>
+          </article>
+          <article class="ws-card" data-size-card="large">
+            <div class="ws-card__top">
+              <h4 class="ws-card__name">Large</h4>
+              <p class="ws-card__price" data-price></p>
+              <p class="ws-card__per">per person</p>
+            </div>
+            <p class="ws-card__desc">A generous ottoman for the living room that works as a footrest, extra seat or coffee table.</p>
+            <dl class="ws-card__facts">
+              <dt>Finished size</dt><dd data-dims></dd>
+              <dt>Session</dt><dd data-hours></dd>
+              <dt>Max places</dt><dd data-group></dd>
+            </dl>
+            <p class="ws-card__next" data-next></p>
+            <a class="btn ws-card__btn" href="booking?size=large">Book large</a>
+          </article>
+        </div>
+
+        <div class="ws-gift">
+          <div>
+            <h3 class="ws-gift__title">Give it as a gift</h3>
+            <p>Every workshop can be bought as a gift voucher. Choose "Buy as a gift, no date yet" on the booking page and you'll get a voucher code by email. They redeem it on the booking page by picking a date that suits them. Vouchers are valid for 6 months from purchase.</p>
+          </div>
+          <a class="btn" href="booking?gift">Buy a gift voucher</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT'S INCLUDED ============ -->
+    <section class="svc-section">
+      <div class="svc-inner">
+        <div class="svc-intro">
+          <div class="svc-intro__heading"><h2 class="h2">What's included</h2></div>
+          <ul class="ws-list svc-intro__text">
+            <li>All tools and materials, from staple guns to foam</li>
+            <li>A wooden base, pre-cut and drilled, ready for you to assemble and upholster</li>
+            <li>Your choice from a selection of fabrics from Designers Guild, Clarke &amp; Clarke, Harlequin and Linwood</li>
+            <li>If you'd like a fabric from outside this selection, just ask. An additional charge may apply, and I'll confirm it before your workshop.</li>
+            <li>Fire-retardant foams and fabrics that meet UK fire safety regulations</li>
+            <li>Your finished footstool to take home</li>
+          </ul>
+        </div>
+        <div class="svc-intro">
+          <div class="svc-intro__heading"><h2 class="h2">Good to know</h2></div>
+          <div class="svc-intro__text ws-faq">
+            <div>
+              <h3 class="ws-faq__q">Do I need any experience?</h3>
+              <p>None at all. I'll show you each step before you do it, and I'm on hand the whole time.</p>
+            </div>
+            <div>
+              <h3 class="ws-faq__q">Where are the workshops?</h3>
+              <p>In my studio in SW15, with free parking. I'll send the full address and directions when you book.</p>
+            </div>
+            <div>
+              <h3 class="ws-faq__q">What should I wear?</h3>
+              <p>Comfortable clothes you don't mind getting a bit of fluff on, and closed-toe shoes.</p>
+            </div>
+            <div>
+              <h3 class="ws-faq__q">Can I book for a group or as a gift?</h3>
+              <p>Yes. You can book several places in one go, up to a full class (5 for small, 4 for medium and 3 for large). Any workshop can also be bought as a gift voucher (see below). For a private class, <a href="#contact">send me a message</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="ws-cta">
+          <p class="svc-text">Ready to make something you'll keep for years?</p>
+          <a class="btn" href="booking">See dates and book</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact: global component injected by main.js -->
+    <div data-contact></div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="logo logo--footer" href="/" aria-label="Laze home">laze</a>
+        <div class="footer-right">
+          <nav class="footer-links" aria-label="Footer">
+            <a href="/#services">Services</a>
+            <a href="furniture">Furniture</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="social" aria-label="Social links">
+            <a href="https://www.instagram.com/laze.london/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.linkedin.com/in/hniven/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="divider"></div>
+        <div class="credits">
+          <span>© 2026 Laze. All rights reserved</span>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/cookies">Cookie Policy</a>
+          <button type="button" data-cookie-settings>Cookie settings</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js?v=23"></script>
+  <script src="workshops.js?v=20"></script>
+  <script src="consent.js?v=2"></script>
+</body>
+</html>
